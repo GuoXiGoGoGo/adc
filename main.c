@@ -5,7 +5,6 @@
 #include "Delay.h"
 #include "PWM.h"
 
-// 发送字符串
 static void SendStr(unsigned char *str)
 {
     while (*str) {
@@ -13,7 +12,6 @@ static void SendStr(unsigned char *str)
     }
 }
 
-// 发送无符号整数
 static void SendUint(unsigned int val)
 {
     unsigned char buf[6];
@@ -65,6 +63,7 @@ void main(void)
 
     UART_Init();
     PWM_Init();
+    PWM_SetFreq(15);     // 15Hz 方波，每半周期 ~33ms
 
     while (1)
     {
@@ -78,6 +77,6 @@ void main(void)
         SendUint(adc_aux);
         UART_SendByte('\n');
 
-        Delay(100);
+        Delay(1);          // 1ms 延时，快速采样看清高低变化
     }
 }
