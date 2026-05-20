@@ -63,7 +63,7 @@ void main(void)
 
     UART_Init();
     PWM_Init();
-    PWM_SetFreq(15);     // 15Hz 方波，每半周期 ~33ms
+    PWM_SetFreq(1);      // 1Hz 方波，每半周期 500ms
 
     while (1)
     {
