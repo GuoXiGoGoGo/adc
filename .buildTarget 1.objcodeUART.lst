@@ -1,0 +1,14 @@
+C51 COMPILER V9.54   _CODEUART                                                             05/20/2026 15:43:14 PAGE 1   
+
+
+C51 COMPILER V9.54, COMPILATION OF MODULE _CODEUART
+OBJECT MODULE PLACED IN .buildTarget 1.objcodeUART.o
+COMPILER INVOKED BY: D:\Keil5 51\C51\BIN\C51.exe .codeUART.c OMF2 TABS(4) CODE NOCOND SYMBOLS INCDIR(../../Keil5 51/C51/
+                    -INC/Atmel;code;../../Keil5 51/C51/INC) DEFINE(__UVISION_VERSION=526) OPTIMIZE(8,SPEED) LARGE ROM(LARGE) PRINT(.buildTarg
+                    -et 1.objcodeUART.lst) OBJECT(.buildTarget 1.objcodeUART.o)
+
+line level    source
+
+*** ERROR C318 OF .codeUART.c: can't open file '.codeUART.c'
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  1 ERROR(S)
